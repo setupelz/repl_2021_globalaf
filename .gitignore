@@ -1,0 +1,38 @@
+# ---- Raw World Bank files: downloaded from Dataverse (doi:10.7910/DVN/DP2V5I) by
+# Code/00_download_inputs.R, listed in Data/raw/download_manifest.csv. Only the
+# de-identified copies below are tracked. Data/processed/ is rebuilt by run_all.R. ----
+/Data/raw/*/*
+!/Data/raw/cambodia/Main Dataset.dta
+!/Data/raw/kenya/MTF_HH_Core_Survey_Final_Data_trimmed-2.dta
+!/Data/raw/myanmar/Myanmar_01_main.dta
+!/Data/raw/niger/MTF_Cooking_Solution.dta
+!/Data/raw/niger/MTF_Fuels.dta
+!/Data/raw/niger/MTF_HH_main.dta
+!/Data/raw/niger/MTF_HH_Roaster.dta
+!/Data/raw/niger/MTF_Lighting.dta
+!/Data/raw/niger/MTF_Solar_products.dta
+!/Data/raw/saotomeandprincipe/stp_main.dta
+/Data/raw/nigeria/
+/Data/processed/
+
+# ---- Local material kept out of the release: manuscript source, past logs and
+# outputs, audit helpers, author notes ----
+/_not_for_release/
+/_local/
+
+# ---- R environment ----
+/renv/extra/
+/renv/library/
+/renv/staging/
+/renv/local/
+/renv/cellar/
+/renv/lock/
+/renv/python/
+/renv/sandbox/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# ---- OS ----
+.DS_Store

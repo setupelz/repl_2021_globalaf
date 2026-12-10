@@ -1,0 +1,75 @@
+# Paths that never enter the repository or a deposit. One path or glob per line,
+# relative to the project root. Mirrored in .gitignore.
+#
+# Raw World Bank files: downloaded by Code/00_download_inputs.R (Data/raw/download_manifest.csv)
+/Data/raw/cambodia/HHRoster.dta
+/Data/raw/cambodia/Roster H.dta
+/Data/raw/cambodia/Roster I.dta
+/Data/raw/cambodia/Solar Roster.dta
+/Data/raw/ethiopia/Identification.dta
+/Data/raw/ethiopia/Section A_HHRoster.dta
+/Data/raw/ethiopia/Section C.dta
+/Data/raw/ethiopia/Section C_C125_143.dta
+/Data/raw/ethiopia/Section C_C144_165.dta
+/Data/raw/ethiopia/Section H.dta
+/Data/raw/ethiopia/Section H_H10.dta
+/Data/raw/ethiopia/Section I.dta
+/Data/raw/ethiopia/Section I_I13.dta
+/Data/raw/ethiopia/Section I_main_cookstove.dta
+/Data/raw/ethiopia/Section L_consumption.dta
+/Data/raw/ethiopia/Section L_expenditure.dta
+/Data/raw/ethiopia/Section L_goods&services.dta
+/Data/raw/ethiopia/Section M_M17_M41.dta
+/Data/raw/ethiopia/weights_ethiopia.dta
+/Data/raw/honduras/MTF_HN17_C_solar_clean.dta
+/Data/raw/honduras/MTF_HN17_HH_clean.dta
+/Data/raw/honduras/MTF_HN17_H_clean.dta
+/Data/raw/honduras/MTF_HN17_I_ALL.dta
+/Data/raw/kenya/MTF_HH_Cooking_Data_Final.dta
+/Data/raw/kenya/MTF_HH_Roster.dta
+/Data/raw/kenya/MTF_HH_Sec.M3_Asset_Data_Final.dta
+/Data/raw/kenya/MTF_HH_Solar_Roster.dta
+/Data/raw/kenya/weight.dta
+/Data/raw/myanmar/Myanmar_02_individual.dta
+/Data/raw/myanmar/Myanmar_03_appliance.dta
+/Data/raw/myanmar/Myanmar_05_solar.dta
+/Data/raw/myanmar/Myanmar_09_Cookstove_H1A.dta
+/Data/raw/myanmar/Myanmar_10_Cookstove_detailed.dta
+/Data/raw/myanmar/weights_myanmar.dta
+/Data/raw/nepal/C_SolarBasedDevice.dta
+/Data/raw/nepal/FamilyMembers.dta
+/Data/raw/nepal/J_Cookstove.dta
+/Data/raw/nepal/M_consumption.dta
+/Data/raw/nepal/NLIST2_Appliance.dta
+/Data/raw/nepal/maindataset.dta
+/Data/raw/nepal/sample_weights.dta
+/Data/raw/rwanda/Main dataset.dta
+/Data/raw/rwanda/Section A.dta
+/Data/raw/rwanda/Section C.dta
+/Data/raw/rwanda/Section H.dta
+/Data/raw/rwanda/Section I.dta
+/Data/raw/rwanda/Section L.dta
+/Data/raw/zambia/EXPRESS SECTIONS.dta
+/Data/raw/zambia/SECTION A  HOUSEHOLD ROSTER.dta
+/Data/raw/zambia/SECTION C SOLAR DEVICES.dta
+/Data/raw/zambia/SECTION C SUPPLY AND DEMAND FOR ELECTRICTY C120-C123.dta
+/Data/raw/zambia/SECTION H HOUSEHOLD FUEL CONSUMPTION H1-H18.dta
+/Data/raw/zambia/SECTION I USE OF COOKSTOVES.dta
+/Data/raw/zambia/SECTION L CONSUMPTION_EXPENDITURE.dta
+/Data/raw/zambia/SECTION N HOUSEHOLD ASSETS ELECTRIC.dta
+/Data/raw/zambia/sample_weight.dta
+/Data/raw/*/*.zip
+# Unused by the paper: Nigeria survey (not among the ten countries)
+/Data/raw/nigeria/
+# Redundant local duplicates of four Honduras files, and the World Bank cleaning script
+# (it names a staff machine path; not used)
+/Data/raw/honduras/raw-data_honduras/
+# Misplaced: the Kenya cooking file under Nepal
+/Data/raw/nepal/MTF_HH_Cooking_Data_Final.dta
+# Identifiable originals of the de-identified files, author notes, manuscript source
+_local/
+_not_for_release/
+# Machine-specific
+/renv/library/
+/renv/extra/
+/Rplots.pdf

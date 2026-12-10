@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this archive, cite the paper below. The data are cited by their Dataverse DOI and the World Bank ESMAP MTF surveys."
+title: "Replication archive: Application of an alternative framework for measuring progress towards SDG 7.1"
+type: software
+license: MIT
+authors:
+  - family-names: Pelz
+    given-names: Setu
+    affiliation: International Institute for Applied Systems Analysis
+    orcid: https://orcid.org/0000-0002-3528-8679
+  - family-names: Pachauri
+    given-names: Shonali
+  - family-names: Rao
+    given-names: Narasimha
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/DP2V5I
+    description: "Harvard Dataverse replication deposit (data and 2021 code)"
+preferred-citation:
+  type: article
+  title: "Application of an alternative framework for measuring progress towards SDG 7.1"
+  authors:
+    - family-names: Pelz
+      given-names: Setu
+    - family-names: Pachauri
+      given-names: Shonali
+    - family-names: Rao
+      given-names: Narasimha
+  journal: "Environmental Research Letters"
+  volume: 16
+  start: "084048"
+  year: 2021
+  doi: 10.1088/1748-9326/ac16a1

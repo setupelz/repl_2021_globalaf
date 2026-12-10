@@ -1,0 +1,57 @@
+path,dataverse_id,md5,original_format
+Data/raw/cambodia/HHRoster.dta,4901418,ca3d0affdfe08a6969a9b22f942da6ba,TRUE
+Data/raw/cambodia/Roster H.dta,4901427,91195adf13620dc152cfdbcbbbf34745,TRUE
+Data/raw/cambodia/Roster I.dta,4901382,66a4e14a9d118e4edfb4aa6c805a9b0c,TRUE
+Data/raw/cambodia/Solar Roster.dta,4901372,67d4440150ad341201ec564be8ef4a92,TRUE
+Data/raw/ethiopia/Identification.dta,4901409,5def36bc4fd7af611bdf88941cbdf0c6,TRUE
+Data/raw/ethiopia/Section A_HHRoster.dta,4901368,6389c6f991446c304bed3256fabb217f,TRUE
+Data/raw/ethiopia/Section C.dta,4901421,3c4ffbd1a03647ab05f336574bf25e13,TRUE
+Data/raw/ethiopia/Section C_C125_143.dta,4901392,0a421aba5f4df5508cff9874b1c36741,TRUE
+Data/raw/ethiopia/Section C_C144_165.dta,4901350,421960ce495e7a3a53f073fc472f2b24,TRUE
+Data/raw/ethiopia/Section H.dta,4901448,694b613198282584780c6339051c3f80,TRUE
+Data/raw/ethiopia/Section H_H10.dta,4901451,b4f303bf03218b6d88bac69bd3388430,TRUE
+Data/raw/ethiopia/Section I.dta,4901341,2e5f0ddcf5c6b554f9bb3ece09104761,TRUE
+Data/raw/ethiopia/Section I_I13.dta,4901397,7e360bc71b99b2a134f3f08e1d952bf7,TRUE
+Data/raw/ethiopia/Section I_main_cookstove.dta,4901340,f3edaacff592e32a353592821b654488,TRUE
+Data/raw/ethiopia/Section L_consumption.dta,4901394,8223800b6c71cd6ab70339368974a6e2,TRUE
+Data/raw/ethiopia/Section L_expenditure.dta,4901375,537e53f9c00cb0ace2d4db41a34632b0,TRUE
+Data/raw/ethiopia/Section L_goods&services.dta,4901396,16bdf4890ce00906cb71655c498bb2c3,TRUE
+Data/raw/ethiopia/Section M_M17_M41.dta,4901376,720c4555513ae5a4b7f13b9097101b0d,TRUE
+Data/raw/ethiopia/weights_ethiopia.dta,4901379,8045a01098ab29af41aa774bdf8c44da,TRUE
+Data/raw/honduras/MTF_HN17_C_solar_clean.dta,4901462,b4a420c4abf2d73b68451c4b00420d4b,TRUE
+Data/raw/honduras/MTF_HN17_HH_clean.dta,4901333,3b6e4daaa98e12344367d620ef570ae2,TRUE
+Data/raw/honduras/MTF_HN17_H_clean.dta,4901391,ba9ed9eac78257ec356dfe4024b28543,TRUE
+Data/raw/honduras/MTF_HN17_I_ALL.dta,4901455,461c27cb36e1578aee67484072fe1e7d,TRUE
+Data/raw/kenya/MTF_HH_Cooking_Data_Final.dta,4901358,7beb4f31c699736e9ed631abbd3bd0e3,TRUE
+Data/raw/kenya/MTF_HH_Roster.dta,4901453,587481a4252aa5d969bf0e4f39e42462,TRUE
+Data/raw/kenya/MTF_HH_Sec.M3_Asset_Data_Final.dta,4901338,852f4ceda21b97b37684cc942aa1684b,TRUE
+Data/raw/kenya/MTF_HH_Solar_Roster.dta,4901407,1b19be77169a571c0208a9f29e1c2c02,TRUE
+Data/raw/kenya/weight.dta,4901449,9d22ddb258c982cd6d6f372d7d7ade6a,TRUE
+Data/raw/myanmar/Myanmar_02_individual.dta,4901410,967420982ec3f305a71a05010d639661,TRUE
+Data/raw/myanmar/Myanmar_03_appliance.dta,4901467,e0ff84a309d1717cc4a3b191a485f69b,TRUE
+Data/raw/myanmar/Myanmar_05_solar.dta,4901336,d15926bab7ceaffcbaf01e4817504ced,TRUE
+Data/raw/myanmar/Myanmar_09_Cookstove_H1A.dta,4901398,314f5c8db9147492095f92bcfc7a3ec5,TRUE
+Data/raw/myanmar/Myanmar_10_Cookstove_detailed.dta,4901422,105abadbc395eecc48c2723dd533c289,TRUE
+Data/raw/myanmar/weights_myanmar.dta,4901428,b5ae94b2fa9ae641506e21453f756c68,TRUE
+Data/raw/nepal/C_SolarBasedDevice.dta,4901371,855cb0bb834bdf08208452d765878f4a,TRUE
+Data/raw/nepal/FamilyMembers.dta,4901373,0c719f1ef9fe82bd6a859b9ffb219730,TRUE
+Data/raw/nepal/J_Cookstove.dta,4901393,9956fd165336bee3770f7cc1ae19c08c,TRUE
+Data/raw/nepal/M_consumption.dta,4901461,700751a0e2d85c5b4d1d473d1abd4158,TRUE
+Data/raw/nepal/NLIST2_Appliance.dta,4901356,a171c075d0e7da364d49c70a1c58339d,TRUE
+Data/raw/nepal/maindataset.dta,4901432,ef49af7ac75ca7f5f8870888b998f3fa,TRUE
+Data/raw/nepal/sample_weights.dta,4901337,5c82049291ab5c6d053da21ec5864144,TRUE
+Data/raw/rwanda/Main dataset.dta,4901362,71823e00e77039daf509ce5e31ab5517,TRUE
+Data/raw/rwanda/Section A.dta,4901335,47423e7d1e9d279f934e2797dd81c0a6,TRUE
+Data/raw/rwanda/Section C.dta,4901343,ad3bbf2c53f6dd7eb2ffa2012acec685,TRUE
+Data/raw/rwanda/Section H.dta,4901390,bfcf0835e78ba26071938c031a598dd2,TRUE
+Data/raw/rwanda/Section I.dta,4901348,6a491b562e0cc78b93acb0c186a0f1ca,TRUE
+Data/raw/rwanda/Section L.dta,4901466,16a10d972e466f3669cd9a25d8864ec1,TRUE
+Data/raw/zambia/EXPRESS SECTIONS.dta,4901344,9a86caa4b567cfbfac44cdb93eff6f21,TRUE
+Data/raw/zambia/SECTION A  HOUSEHOLD ROSTER.dta,4901426,c0e99bf14205f3e7d7e76c7dda60b48f,TRUE
+Data/raw/zambia/SECTION C SOLAR DEVICES.dta,4901359,9ecd87c6385c024672f0166e6ec46256,TRUE
+Data/raw/zambia/SECTION C SUPPLY AND DEMAND FOR ELECTRICTY C120-C123.dta,4901353,c2bf08b558bff7ee48e2994d2eec50a4,TRUE
+Data/raw/zambia/SECTION H HOUSEHOLD FUEL CONSUMPTION H1-H18.dta,4901361,4eca9a8e06857c9c15af5d05305875f3,TRUE
+Data/raw/zambia/SECTION I USE OF COOKSTOVES.dta,4901355,18e00c4216e329a34652a857195dbfef,TRUE
+Data/raw/zambia/SECTION L CONSUMPTION_EXPENDITURE.dta,4901416,f4be456967df2a3509ad4f02c6eb508d,TRUE
+Data/raw/zambia/SECTION N HOUSEHOLD ASSETS ELECTRIC.dta,4901347,a116683042266ff0f09ebb59e91b464c,TRUE
+Data/raw/zambia/sample_weight.dta,4901438,7107abb563f642742d3776f45fbb0ad2,TRUE
