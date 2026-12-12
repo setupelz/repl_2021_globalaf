@@ -1,12 +1,16 @@
 # Application of an alternative framework for measuring progress towards SDG 7.1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122617.svg)](https://doi.org/10.5281/zenodo.25122617)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25122617 (all versions).
+
 Replication archive for:
 
 > Pelz, S., Pachauri, S. and Rao, N. (2021). Application of an alternative
 > framework for measuring progress towards SDG 7.1. *Environmental Research
 > Letters* 16, 084048. https://doi.org/10.1088/1748-9326/ac16a1
 
-Data deposit: Harvard Dataverse, https://doi.org/10.7910/DVN/DP2V5I (version 2.0, CC0 1.0).
+Data deposit: Harvard Dataverse, https://doi.org/10.7910/DVN/DP2V5I (version 3.0, CC0 1.0).
 Replication notes, including the updated Tables 5 and 6: `REPLICATION.md`.
 
 ## Run
@@ -86,7 +90,7 @@ Fig. 2 and SI Fig. A3 are placed without a seed and move between runs.
 
 The raw data are the World Bank ESMAP Multi-Tier Framework (MTF) household
 surveys for ten countries, downloaded from energydata.info in 2020 and 2021 and
-deposited unchanged at Harvard Dataverse, https://doi.org/10.7910/DVN/DP2V5I.
+deposited at Harvard Dataverse, https://doi.org/10.7910/DVN/DP2V5I; version 3.0 holds them without the direct identifiers.
 
 **Shipped in this repository:** de-identified copies of the ten files that held
 direct identifiers the analysis does not use, at the deposit's own paths in
